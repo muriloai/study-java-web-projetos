@@ -14,6 +14,14 @@ Repositório reunindo projetos práticos e didáticos de desenvolvimento web em 
   Aplicação web MVC com Java, Servlets, JSP e arquivo de traduções (22 pares inglês-português), acompanhada de 3 testes funcionais com Selenium WebDriver.  
   Acesse em [TradutorMVC/](TradutorMVC/README.md).
 
+- **UsuarioDAOJDBC**  
+  Camada de acesso a dados em Java utilizando JDBC puro (`PreparedStatement` e `ResultSet`) para a tabela `usuario`, testada com DBUnit e JUnit.  
+  Acesse em [UsuarioDAOJDBC/](UsuarioDAOJDBC/README.md).
+
+- **ForumGamificado**  
+  Fórum web completo com cadastro, login, tópicos, comentários e ranking de pontos em Servlets, JSP e JDBC, testado com Selenium WebDriver.  
+  Acesse em [ForumGamificado/](ForumGamificado/README.md).
+
 ## Como usar
 
 1. Entre na pasta do projeto desejado e consulte o respectivo `README.md`.
