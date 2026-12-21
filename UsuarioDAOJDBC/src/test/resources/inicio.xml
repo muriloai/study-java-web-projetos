@@ -1,0 +1,4 @@
+<dataset>
+    <usuario login="joao" email="joao@email.com" nome="Joao Silva" senha="123" pontos="10" />
+    <usuario login="maria" email="maria@email.com" nome="Maria Souza" senha="456" pontos="25" />
+</dataset>
