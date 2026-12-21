@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Conversor de Temperatura</title>
+</head>
+<body>
+    <h1>Conversor de Temperatura</h1>
+    <form action="converter" method="post">
+        <label for="tipo">Tipo de conversao:</label>
+        <select name="tipo" id="tipo">
+            <option value="c_to_f">Celsius para Fahrenheit</option>
+            <option value="f_to_c">Fahrenheit para Celsius</option>
+        </select>
+        <br><br>
+        <label for="valor">Valor:</label>
+        <input type="text" name="valor" id="valor" required>
+        <br><br>
+        <button type="submit" id="converter">Converter</button>
+    </form>
+</body>
+</html>
