@@ -10,6 +10,10 @@ Repositório reunindo projetos práticos e didáticos de desenvolvimento web em 
   Aplicação web com HTML e Servlet Java puro para conversão entre Celsius e Fahrenheit, acompanhada de testes funcionais automatizados com Selenium WebDriver.  
   Acesse em [ConversorTemperatura/](ConversorTemperatura/README.md).
 
+- **TradutorMVC**  
+  Aplicação web MVC com Java, Servlets, JSP e arquivo de traduções (22 pares inglês-português), acompanhada de 3 testes funcionais com Selenium WebDriver.  
+  Acesse em [TradutorMVC/](TradutorMVC/README.md).
+
 ## Como usar
 
 1. Entre na pasta do projeto desejado e consulte o respectivo `README.md`.
